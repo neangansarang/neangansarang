@@ -10,4 +10,4 @@ public struct AboutMe {
 }
 ```
 
-I solve problems using the tools available to me. I generally like using Swift and SwiftUI but not afraid to try something new.
+I solve problems using the some tools, because tools is way to some target!
